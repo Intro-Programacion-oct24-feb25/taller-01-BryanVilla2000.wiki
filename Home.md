@@ -119,7 +119,16 @@
 
 ![image](https://github.com/user-attachments/assets/d4e07395-e792-4dfe-a483-4d11192e9a0e)
 
-* 
+* Por medio de la terminal instalamos el archivo descargado 
+
+`sudo apt install ./sublime-text_build-3211_amd64.deb`
+
+![image](https://github.com/user-attachments/assets/b0eb2f43-851f-431d-b1b5-8ef36ef75fbc)
+
+* Finalmente abrimos Sublimetext para verificar si la instalacion fue realizada con exito 
+
+![image](https://github.com/user-attachments/assets/c08bee8c-fe8f-42be-83c8-c3cba7c68d40)
+
 
 
 
